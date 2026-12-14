@@ -1,0 +1,124 @@
+community_id: "comm_peb_01"
+name: "Prestige Emerald Bay (Bengaluru)"
+slug: "prestige-emerald-bay"
+city: "Bengaluru"
+state: "Karnataka"
+total_units: 600
+towers: ["Tower A - Cauvery", "Tower B - Kabini", "Tower C - Tungabhadra"]
+last_verified: "2026-11-15"
+regulatory_disclaimer: >
+  Community rules reflect AOA Bye-Laws as of the last verified date. Karnataka state
+  registration, stamp duty, and Bengaluru City Police tenant verification norms are
+  subject to statutory updates; verify with the Estate Office before execution.
+
+move_rules:
+  allowed_days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+  sunday_moves_allowed: false
+  sunday_exception_policy: "Only medical emergencies or single-item appliance deliveries with 48h prior Estate Manager approval."
+  festival_blackout_dates:
+    - "2026-01-14"
+    - "2026-10-20"
+    - "2026-11-08"
+  service_lift_hours:
+    start: "09:00"
+    end: "18:00"
+  slot_duration_hours: 3
+  slots:
+    - id: "SLOT_09_12"
+      label: "09:00 AM - 12:00 PM"
+      start_hour: 9
+      end_hour: 12
+    - id: "SLOT_12_15"
+      label: "12:00 PM - 03:00 PM"
+      start_hour: 12
+      end_hour: 15
+    - id: "SLOT_15_18"
+      label: "03:00 PM - 06:00 PM"
+      start_hour: 15
+      end_hour: 18
+  max_concurrent_moves_per_tower: 1
+  max_concurrent_moves_community: 3
+  min_advance_booking_hours: 24
+  move_out_notice_days: 30
+  short_notice_penalty_inr: 2500
+
+documents:
+  tenant_move_in:
+    - type: "rental_agreement"
+      label: "Registered or e-Stamped Rental Agreement (Karnataka)"
+      required: true
+      expiry_check: true
+    - type: "owner_noc"
+      label: "Signed Owner No-Objection Certificate (NOC)"
+      required: true
+      expiry_check: false
+    - type: "govt_id"
+      label: "Government Photo ID (Aadhaar / Passport / Driving Licence)"
+      required: true
+      expiry_check: false
+    - type: "police_verification"
+      label: "Bengaluru City Police Tenant Verification Acknowledgement"
+      required: true
+      expiry_check: false
+    - type: "aoa_undertaking"
+      label: "Signed AOA Bye-Laws & House Rules Undertaking"
+      required: true
+      expiry_check: false
+  owner_move_in:
+    - type: "sale_deed"
+      label: "Registered Sale Deed / Khata Extract"
+      required: true
+      expiry_check: false
+    - type: "govt_id"
+      label: "Government Photo ID (Aadhaar / Passport)"
+      required: true
+      expiry_check: false
+    - type: "aoa_undertaking"
+      label: "Signed AOA Bye-Laws & House Rules Undertaking"
+      required: true
+      expiry_check: false
+  move_out:
+    - type: "owner_noc"
+      label: "Owner Move-Out Clearance & Deposit Refund Instruction"
+      required: true
+      expiry_check: false
+    - type: "utility_clearance"
+      label: "BESCOM / Sub-meter & Gas Final Reading Slip"
+      required: true
+      expiry_check: false
+
+fees_inr:
+  tenant_move_in_fee: 3500
+  owner_move_in_fee: 2000
+  move_out_fee: 3500
+  refundable_caution_deposit: 10000
+  gst_rate: 0.18
+  damage_deduction_schedule:
+    lift_padding_tear: 3000
+    corridor_wall_scuff_repaint: 2500
+    lobby_tile_chip: 4500
+    access_card_unreturned: 500
+    parking_sticker_unreturned: 300
+
+utilities:
+  electricity_provider: "BESCOM (Bengaluru Electricity Supply Company)"
+  water_provider: "BWSSB + Community STP/Tanker Sub-meter"
+  gas_provider: "GAIL Gas Bengaluru / Indane Piped Reticulated"
+  isp_partners: ["ACT Fibernet", "Airtel Xstream", "JioFiber"]
+
+bylaws_clauses:
+  - clause_id: "BYLAW-4.1"
+    title: "Service Lift Usage & Padding"
+    text: "All household shifting must strictly use the designated Service/Goods Lift with protective padding installed by housekeeping prior to slot start. Passenger lifts shall not carry furniture, appliances, or cartons."
+  - clause_id: "BYLAW-4.2"
+    title: "Permitted Shifting Days & Hours"
+    text: "Shifting is permitted Monday through Saturday between 09:00 AM and 06:00 PM. No shifting is allowed on Sundays or declared community festival blackout days so residents enjoy peaceful holidays."
+  - clause_id: "BYLAW-4.3"
+    title: "Heavy Vehicle & Mover Entry"
+    text: "Packers and movers trucks exceeding 14 feet must park in the designated Commercial Loading Bay near Gate 2. All mover crew must deposit valid ID at Security and wear visitor badges."
+  - clause_id: "BYLAW-5.1"
+    title: "Tenant Police Verification & AOA Onboarding"
+    text: "Every incoming tenant must submit e-stamped rental agreement, owner NOC, and Bengaluru Police tenant verification acknowledgement at least 24 hours before move-in gate pass issuance."
+  - clause_id: "BYLAW-6.2"
+    title: "Caution Deposit & Damage Recovery"
+    text: "The INR 10,000 refundable caution deposit is returned within 7 working days post move-out exit inspection, net of verified common-area damages, pending maintenance dues, or short-notice penalties."
